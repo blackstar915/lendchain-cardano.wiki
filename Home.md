@@ -1,5 +1,6 @@
 Welcome to the lendchain-cardano wiki!
-Users can lock digital assets as collateral and receive instant liquidity while maintaining ownership of their holdings. The protocol uses smart contracts to automatically manage loan issuance, interest calculation, and repayment conditions, ensuring transparency and security.
+the first project in web 3 
+where Users can lock digital assets as collateral and receive instant liquidity while maintaining ownership of their holdings. The protocol uses smart contracts to automatically manage loan issuance, interest calculation, and repayment conditions, ensuring transparency and security.
 
 Objectives
 
